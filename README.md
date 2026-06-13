@@ -1,16 +1,21 @@
-# weather_app
+# Weather Forecast App
 
-A new Flutter project.
+A simple Flutter app that provides real-time weather forecasts using a free weather API.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Current weather information
+- Temperature, humidity, and wind speed
+- Weather conditions and icons
+- Search weather by city
+- Clean and user-friendly UI
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter
+- Dart
+- OpenWeatherMap API (Free)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+
+Aswin S (Intern ID : CITS823)
